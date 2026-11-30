@@ -300,3 +300,9 @@ The goal of this repository is to monitor my progress and practise different tec
     Language Used: Python\
     File Name: 48.stalactites_stalagmites.py\
     Status: Completed
+
+49. Challenge Name: Hidden Anagrams \
+    Description: Create a function to find a hidden anagram in a given string.\
+    Language Used: Python\
+    File Name: 49.hidden_anagrams.py\
+    Status: Completed
