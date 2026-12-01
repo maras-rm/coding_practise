@@ -306,3 +306,9 @@ The goal of this repository is to monitor my progress and practise different tec
     Language Used: Python\
     File Name: 49.hidden_anagrams.py\
     Status: Completed
+
+50. Challenge Name: Replacing Letters \
+    Description: Create a function to replace each letter in a string with its position in the alphabet.\
+    Language Used: Python\
+    File Name: 50.replace_letters.py\
+    Status: Completed
