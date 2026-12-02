@@ -312,3 +312,9 @@ The goal of this repository is to monitor my progress and practise different tec
     Language Used: Python\
     File Name: 50.replace_letters.py\
     Status: Completed
+
+51. Challenge Name: Longest Daily Streak \
+    Description: Create a function to find the longest daily streak of a habit.\
+    Language Used: Python\
+    File Name: 51.longest_daily_streak.py\
+    Status: Completed
