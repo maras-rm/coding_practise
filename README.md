@@ -318,3 +318,9 @@ The goal of this repository is to monitor my progress and practise different tec
     Language Used: Python\
     File Name: 51.longest_daily_streak.py\
     Status: Completed
+
+52. Challenge Name: List Chunking\
+    Description: Create a function to split a list into chunks of a specified size.\
+    Language Used: Python\
+    File Name: 52.list_chunking.py\
+    Status: Completed
