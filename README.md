@@ -330,3 +330,9 @@ The goal of this repository is to monitor my progress and practise different tec
     Language Used: Python\
     File Name: 53.abundant_num.py\
     Status: Completed
+
+54. Challenge Name: Explosion Intensity\
+    Description: Create a function to represent the intensity of an explosion of a word.\
+    Language Used: Python\
+    File Name: 54.explosion_intensity.py\
+    Status: Completed
