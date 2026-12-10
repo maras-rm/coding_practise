@@ -336,3 +336,9 @@ The goal of this repository is to monitor my progress and practise different tec
     Language Used: Python\
     File Name: 54.explosion_intensity.py\
     Status: Completed
+
+55. Challenge Name: Dividing Chocolates\
+    Description: Create a function to divide a certain number of chocolates among a group of children.\
+    Language Used: Python\
+    File Name: 55.dividing_chocolates.py\
+    Status: Completed
