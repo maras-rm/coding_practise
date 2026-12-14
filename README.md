@@ -342,3 +342,9 @@ The goal of this repository is to monitor my progress and practise different tec
     Language Used: Python\
     File Name: 55.dividing_chocolates.py\
     Status: Completed
+
+56. Challenge Name: Numeric Seesaw\
+    Description: Create a function to implement a numeric seesaw.\
+    Language Used: Python\
+    File Name: 56.numeric_seesaw.py\
+    Status: Completed
