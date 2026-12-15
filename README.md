@@ -348,3 +348,9 @@ The goal of this repository is to monitor my progress and practise different tec
     Language Used: Python\
     File Name: 56.numeric_seesaw.py\
     Status: Completed
+
+57. Challenge Name: Rock, Paper, Scissors\
+    Description: Create a function to simulate a game of Rock, Paper, Scissors.\
+    Language Used: Python\
+    File Name: 57.rps.py\
+    Status: Completed
