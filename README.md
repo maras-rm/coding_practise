@@ -354,3 +354,9 @@ The goal of this repository is to monitor my progress and practise different tec
     Language Used: Python\
     File Name: 57.rps.py\
     Status: Completed
+
+58. Challenge Name: Rock, Paper, Scissors\
+    Description: Create a function to help jump across an array.\
+    Language Used: Python\
+    File Name: 58.frog_jump.py\
+    Status: Completed
