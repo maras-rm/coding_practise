@@ -355,8 +355,14 @@ The goal of this repository is to monitor my progress and practise different tec
     File Name: 57.rps.py\
     Status: Completed
 
-58. Challenge Name: Rock, Paper, Scissors\
+58. Challenge Name: Frog Jump\
     Description: Create a function to help jump across an array.\
     Language Used: Python\
     File Name: 58.frog_jump.py\
+    Status: Completed
+
+59. Challenge Name: Positive filter\
+    Description: Create a function to filter and return only positive numbers from a list.\
+    Language Used: Python\
+    File Name: 59.pos_filter.py\
     Status: Completed
