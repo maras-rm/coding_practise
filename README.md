@@ -366,3 +366,9 @@ The goal of this repository is to monitor my progress and practise different tec
     Language Used: Python\
     File Name: 59.pos_filter.py\
     Status: Completed
+
+60. Challenge Name: Code Bird\
+    Description: Create a function to convert a bird name into 4 lettered bird code.\
+    Language Used: Python\
+    File Name: 60.code_bird.py\
+    Status: Completed
